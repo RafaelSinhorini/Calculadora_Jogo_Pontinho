@@ -1,0 +1,5 @@
+{
+  "name": "Calculadora Pontinho",
+  "description": "Uma calculadora animada e responsiva para o jogo de cartas Pontinho, com controle de jogadores, rodadas e lógica de estouro de pontos.",
+  "requestFramePermissions": []
+}
