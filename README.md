@@ -1,3 +1,4 @@
+
 # 🃏 CALCULADORA PONTINHO
 
 Uma aplicação web moderna, vibrante e totalmente responsiva projetada especificamente para facilitar a contagem de pontos em partidas de baralho, com foco especial no jogo **Pontinho**.
@@ -61,4 +62,4 @@ Como o projeto é um SPA (Single Page Application) moderno:
 O aplicativo utiliza uma paleta de cores inspirada em mesas de jogos clássicas (verde cassino), com toques de amarelo vibrante para ações principais. A tipografia 'Fredoka' e 'Outfit' foi escolhida para passar uma sensação de modernidade e diversão, sem perder a clareza necessária para a leitura de números.
 
 ---
-*Desenvolvido para tornar suas noites de jogos mais simples e divertidas!* 🃏✨
+*Desenvolvido por Rafa Sinhorini* 🃏✨
