@@ -29,7 +29,7 @@ const SetupScreen: React.FC<SetupScreenProps> = ({ onStart }) => {
   };
 
   return (
-    <div className="w-full flex flex-col items-center animate-in fade-in slide-in-from-bottom-4 duration-700">
+    <div className="w-full flex-1 flex flex-col items-center animate-in fade-in slide-in-from-bottom-4 duration-700">
       <div className="mt-8 mb-6 text-center">
         <div className="flex items-center justify-center gap-2 mb-2">
           <svg className="w-12 h-12 text-yellow-400 drop-shadow-lg" viewBox="0 0 24 24" fill="currentColor">
@@ -90,6 +90,15 @@ const SetupScreen: React.FC<SetupScreenProps> = ({ onStart }) => {
       >
         Jogar
       </button>
+
+      <footer className="mt-auto pb-6 text-center opacity-40">
+        <p className="text-[10px] text-white font-medium uppercase tracking-wider">
+          Desenvolvido por Rafa Sinhorini
+        </p>
+        <p className="text-[10px] text-white">
+          Todos os direitos reservados
+        </p>
+      </footer>
     </div>
   );
 };
